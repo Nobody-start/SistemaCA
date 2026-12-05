@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "recharts": "^3.11.3",
+    "xlsx": "^0.18.5"
+  }
+}
